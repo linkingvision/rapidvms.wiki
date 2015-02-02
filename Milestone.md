@@ -10,3 +10,4 @@
 # OpenCVR 1.3 milestone
 1. GB28181
 2. Data Mining From Hadoop
+3. Video Tour
