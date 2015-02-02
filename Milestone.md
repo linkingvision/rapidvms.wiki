@@ -4,4 +4,5 @@
 3. HLS and OpenCVR API
 4. Hadoop Kafka video realtime push.
 5. Chinese and English language.
-6. Recording plan and trigger recording.
+6. Alarm filter
+7. Recording plan and trigger recording.
