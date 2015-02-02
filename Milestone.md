@@ -6,3 +6,7 @@
 5. Chinese and English language.
 6. Alarm filter
 7. Recording plan and trigger recording.
+
+# OpenCVR 1.3 milestone
+1. GB28181
+2. Data Mining From Hadoop
