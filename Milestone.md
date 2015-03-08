@@ -6,6 +6,7 @@
 5. Chinese and English language.
 6. Alarm filter
 7. Recording plan and trigger recording.
+8. Intel Media h264 decoding support.
 
 # OpenCVR 1.3 milestone
 1. GB28181
