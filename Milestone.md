@@ -11,13 +11,13 @@
 
 # OpenCVR 1.3 milestone
 1. OpenCVC
-2. Full function Android APP(OpenCVC)
+2. Full function Android APP(OpenCVV)
 3. Data Mining From Hadoop
 4. Video Tour
 
 # OpenCVR 1.4 milestone
-1. Full function IOS APP(OpenCVC).
+1. Full function IOS APP(OpenCVV).
 2. GB28181
 
 # OpenCVR 1.5 milestone
-1. Full function Windows app OpenCVC
+1. Full function Windows app OpenCVV
