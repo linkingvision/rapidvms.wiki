@@ -5,9 +5,8 @@
 4. Hadoop Kafka video realtime push.
 5. Chinese and English language.
 6. Alarm filter
-7. Recording plan and trigger recording.
-8. Intel Media H264 decoding support.
-9. Android APP live view
+7. Intel Media H264 decoding support.
+8. Android APP live view
 
 # OpenCVR 1.3 milestone
 1. OpenCVC
@@ -18,6 +17,7 @@
 # OpenCVR 1.4 milestone
 1. Full function IOS APP(OpenCVV).
 2. GB28181
+3. Recording plan and trigger recording.
 
 # OpenCVR 1.5 milestone
 1. Full function Windows app OpenCVV
