@@ -1,18 +1,18 @@
 # OpenCVR 1.2 milestone
 1. Data mining framework and a test plugin
 2. Emap(fix the delete or edit camera crash issue)
-3. OpenCVR API
 4. Hadoop Kafka video realtime push.
 5. Chinese and English language.
 6. Alarm filter
 7. Intel Media H264 decoding support.
-8. Android APP live view
 
 # OpenCVR 1.3 milestone
 1. OpenCVC
-2. Full function Android APP(OpenCVV)
-3. Data Mining From Hadoop
-4. Video Tour
+2. Android APP live view
+3. Full function Android APP(OpenCVV)
+4. Data Mining From Hadoop
+5. Video Tour
+6. OpenCVR API
 
 # OpenCVR 1.4 milestone
 1. Full function IOS APP(OpenCVV).
