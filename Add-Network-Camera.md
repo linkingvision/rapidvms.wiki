@@ -19,3 +19,5 @@ Just Select the File Location
 The Search camera only support ONVIF camera
 Please make sure the select the right interface 
 ![](https://raw.githubusercontent.com/xsmart/ve-img/master/document/devicemgr/search.png)
+
+# Please drag and drop the camera to the view.
