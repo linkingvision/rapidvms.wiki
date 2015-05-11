@@ -1,1 +1,1 @@
-Welcome to the opencvr wiki!
+[Add Network Camera](https://github.com/xsmart/opencvr/wiki/Camera-Add-to-OpenCVR)
