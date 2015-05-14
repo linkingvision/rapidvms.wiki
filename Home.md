@@ -1,5 +1,7 @@
 *  [Features](https://github.com/xsmart/opencvr/wiki/Features)
 
+*  [Software Architecture](https://github.com/xsmart/opencvr/wiki/Software-Architecture)
+
 *  [Add Network Camera](https://github.com/xsmart/opencvr/wiki/Add-Network-Camera)
 
 *  [Start video recording](https://github.com/xsmart/opencvr/wiki/Configure-Recording-Disk)
