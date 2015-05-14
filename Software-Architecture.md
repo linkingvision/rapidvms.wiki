@@ -1,0 +1,1 @@
+![](https://github.com/xsmart/ve-img/blob/master/document/arch/opencvrarch.jpg)
