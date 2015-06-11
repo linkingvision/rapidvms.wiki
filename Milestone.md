@@ -9,6 +9,7 @@
 1. Android APP live view
 2. Full function IOS APP(OpenCVV).
 3. Full function Android APP(OpenCVV)
+4. User add and delete
 
 
 # OpenCVR 1.5 milestone
