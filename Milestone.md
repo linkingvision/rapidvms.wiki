@@ -13,6 +13,7 @@
 
 # OpenCVR 1.5 milestone
 1. Full function Windows app OpenCVV
+2. Alarm search and export.
 
 # OpenCVR 1.6 milestone
 1. OpenCVR Web client support.
