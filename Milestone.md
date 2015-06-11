@@ -1,7 +1,7 @@
 # OpenCVR 1.3 milestone
-1. Full support Remote OpenCVR Client
-2. Video Tour
-3. Video export.
+1. Full support Remote OpenCVR Client, live view, playback, camera tree update, disk tree update
+2. Video Tour, Tour edit, Tour play, Tour Stop
+3. Video export, export task export.
 4. Recording plan and trigger recording.
 5. Intel HW Decoding on Linux.
 
