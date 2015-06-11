@@ -11,10 +11,16 @@
 3. Full function Android APP(OpenCVV)
 4. User add and delete
 
-
 # OpenCVR 1.5 milestone
 1. Full function Windows app OpenCVV
+
+# OpenCVR 1.6 milestone
+1. OpenCVR Web client support.
+
+# OpenCVR 1.7 milestone
+1. OpenCVR Linux distribution.
 
 # OpenCVR 2.0
 1. Adv playback view
 2. GB28181
+3. Smart search.
