@@ -2,13 +2,15 @@
 ![](https://raw.githubusercontent.com/xsmart/ve-img/master/document/devicemgr/camera.png)
 
 ## RTSP 
-* `If the Url play by VLC is rtsp://192.168.1.1/h264      user:admin password:12345`
-* `Then Input the `
-* `IP address: 192.168.1.1`
+* `If the URL to view your camera as a VLC Network Stream is rtsp://admin:12345@192.168.1.5/h264`
+* `Then within the Camer -> New Camera Dialog Screen the settings should be `
+* `IP address: 192.168.1.5`
 * `Port: 554`
 * `User:admin`
 * `Passwd:12345`
 * `RTSP Location: /h264`
+
+**Note:** Your RTSP settings are specific to your camera and manufacturer. Please check your camera documentation for proper RTSP settings.
 
 ## ONVIF
 If you want to select some profile to play, you can set the Profile on, then input the profile Name
