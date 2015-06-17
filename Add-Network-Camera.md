@@ -3,7 +3,7 @@
 
 ## RTSP 
 * `If the URL to view your camera as a VLC Network Stream is rtsp://admin:12345@192.168.1.5/h264`
-* `Then within the Camer -> New Camera Dialog Screen the settings should be `
+* `Then within the Camera -> New Camera Dialog Screen the settings should be `
 * `IP address: 192.168.1.5`
 * `Port: 554`
 * `User:admin`
