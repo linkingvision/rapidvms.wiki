@@ -1,0 +1,1 @@
+# Click the Add Stor in the Setting page
