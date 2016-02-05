@@ -2,6 +2,8 @@
 
 *  [Software Architecture](https://github.com/xsmart/opencvr/wiki/Software-Architecture)
 
+*  [Software Architecture](https://github.com/xsmart/opencvr/wiki/Install)
+
 *  [Add Stor](https://github.com/xsmart/opencvr/wiki/Add-Stor)
 
 *  [Add Network Camera](https://github.com/xsmart/opencvr/wiki/Add-Network-Camera)
