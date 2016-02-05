@@ -2,7 +2,7 @@
 
 *  [Software Architecture](https://github.com/xsmart/opencvr/wiki/Software-Architecture)
 
-*  [Software Architecture](https://github.com/xsmart/opencvr/wiki/Install)
+*  [Install](https://github.com/xsmart/opencvr/wiki/Install)
 
 *  [Add Stor](https://github.com/xsmart/opencvr/wiki/Add-Stor)
 
