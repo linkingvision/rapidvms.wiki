@@ -1,6 +1,6 @@
-# OpenCVR 2.1.0 milestone
+# Rapidvms 3.2 milestone
 1. TODO
 2. TODO.
 
-# OpenCVR 2.2.0 milestone
+# Rapidvms 3.3 milestone
 1. TODO
