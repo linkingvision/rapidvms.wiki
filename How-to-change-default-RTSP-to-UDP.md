@@ -1,0 +1,1 @@
+In the vidcamadd.cpp, change all the VID_CONNECT_TCP to VID_CONNECT_UDP, and if you also can add a button for manual change.
