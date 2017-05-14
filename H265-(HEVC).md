@@ -1,1 +1,0 @@
-### OpenCVR support H265 by the RTSP mode, please refer the Camera add for the RTSP configuration of H265(HEVC)
